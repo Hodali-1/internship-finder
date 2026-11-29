@@ -184,4 +184,4 @@ The app has no login, so there are no user credentials to provide. The Adzuna ap
 
 ## Author
 
-Gatete Irene Hodali ([Hodali-1](https://github.com/Hodali-1))
+Gatete Irene ([Hodali-1](https://github.com/Hodali-1))
