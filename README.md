@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Live site** | http://35.179.146.25 |
-| **Demo video** | [PASTE VIDEO LINK HERE] |
+| **Demo video** | https://www.loom.com/share/6485f5d634f249e3818f4768d71f85a5 |
 | **Source code** | https://github.com/Hodali-1/internship-finder |
 
 ---
